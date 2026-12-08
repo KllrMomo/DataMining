@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📘🐰 Unidad 1 · Fundamentos y Preparación de Datos
+# 📘🐰 Parcial #1 · Fundamentos y Preparación de Datos
 ### *Parcial 1 · Explorar, limpiar y dar forma a los datos* 🍓
 
 </div>
@@ -18,32 +18,32 @@ Antes de entrenar cualquier modelo hay que **conocer y arreglar los datos**. Aqu
 ## 📑 Notebooks
 
 ### 🐣 00 · Entorno
-| # | Notebook | 🍓 Tema |
-|:-:|----------|---------|
-| 00 | [Test de entorno](./00_Entorno/00_test_entorno.ipynb) | Verificar que Python, Pandas y NumPy funcionan |
-| 01 | [Estadística desde cero](./00_Entorno/01_estadistica_desde_cero.ipynb) | Media y desviación estándar manual vs NumPy con 5 millones de datos |
+| 📓 Archivo | Notebook | 🍓 Tema |
+|-----------|----------|---------|
+| `test_entorno.ipynb` | [Test de entorno](./00_Entorno/test_entorno.ipynb) | Verificar que Python, Pandas y NumPy funcionan |
+| `02-DirtyWork.ipynb` | [Estadística desde cero](./00_Entorno/02-DirtyWork.ipynb) | Media y desviación estándar manual vs NumPy con 5 millones de datos |
 
 ### 🚢 01 · Exploración del Titanic
-| # | Notebook | 🍓 Tema |
-|:-:|----------|---------|
-| 02 | [Primer contacto](./01_Exploracion_Titanic/02_primer_contacto_describe.ipynb) | `describe()`, datos faltantes y outliers con IQR |
-| 03 | [Sumarización](./01_Exploracion_Titanic/03_sumarizacion_skew_kurtosis.ipynb) | Asimetría, curtosis y tablas cruzadas |
-| 04 | [Interrogatorio de datos](./01_Exploracion_Titanic/04_interrogatorio_de_datos.ipynb) | Supervivencia, muestreo estratificado, imputación por título |
+| 📓 Archivo | Notebook | 🍓 Tema |
+|-----------|----------|---------|
+| `primer_CV.ipynb` | [Primer contacto](./01_Exploracion_Titanic/primer_CV.ipynb) | `describe()`, datos faltantes y outliers con IQR |
+| `sumarizacion.ipynb` | [Sumarización](./01_Exploracion_Titanic/sumarizacion.ipynb) | Asimetría, curtosis y tablas cruzadas |
+| `interr_Datos.ipynb` | [Interrogatorio de datos](./01_Exploracion_Titanic/interr_Datos.ipynb) | Supervivencia, muestreo estratificado, imputación por título |
 
 ### 📱 02 · Limpieza de la Play Store
-| # | Notebook | 🍓 Tema |
-|:-:|----------|---------|
-| 05 | [Valores nulos](./02_Limpieza_PlayStore/05_valores_nulos.ipynb) | Estrategias de imputación y eliminación |
-| 06 | [Duplicados, instalaciones y precios](./02_Limpieza_PlayStore/06_duplicados_instalaciones_precios.ipynb) | Limpieza de tipos y outliers de precio |
-| 07 | [Parseo de Size y fechas](./02_Limpieza_PlayStore/07_parseo_size_y_fechas.ipynb) | Unidades, fechas e imputación con mediana |
+| 📓 Archivo | Notebook | 🍓 Tema |
+|-----------|----------|---------|
+| `quirofanoDatos.ipynb` | [Valores nulos](./02_Limpieza_PlayStore/quirofanoDatos.ipynb) | Estrategias de imputación y eliminación |
+| `parserTensores.ipynb` | [Duplicados, instalaciones y precios](./02_Limpieza_PlayStore/parserTensores.ipynb) | Limpieza de tipos y outliers de precio |
+| `parseAvanzado.ipynb` | [Parseo de Size y fechas](./02_Limpieza_PlayStore/parseAvanzado.ipynb) | Unidades, fechas e imputación con mediana |
 
 ### 📐 03 · Geometría de datos
-| # | Notebook | 🍓 Tema |
-|:-:|----------|---------|
-| 08 | [Escalamiento y discretización (Titanic)](./03_Geometria_de_Datos/08_escalamiento_discretizacion_titanic.ipynb) | Z-Score, Min-Max, `cut` vs `qcut` |
-| 09 | [Escalamiento y discretización (Play Store)](./03_Geometria_de_Datos/09_escalamiento_discretizacion_playstore.ipynb) | Min-Max en variables virales, anomalías |
-| 10 | [Transformación logarítmica (Titanic)](./03_Geometria_de_Datos/10_transformacion_log_titanic.ipynb) | `log1p`, asimetría, cardinalidad |
-| 11 | [Log y cardinalidad (Play Store)](./03_Geometria_de_Datos/11_log_y_cardinalidad_playstore.ipynb) | Reducción de dimensionalidad y multicolinealidad |
+| 📓 Archivo | Notebook | 🍓 Tema |
+|-----------|----------|---------|
+| `05-DataGeometry_1.ipynb` | [Escalamiento y discretización (Titanic)](./03_Geometria_de_Datos/05-DataGeometry_1.ipynb) | Z-Score, Min-Max, `cut` vs `qcut` |
+| `05-DataGeometry_2.ipynb` | [Escalamiento y discretización (Play Store)](./03_Geometria_de_Datos/05-DataGeometry_2.ipynb) | Min-Max en variables virales, anomalías |
+| `06-DataGeometry-1.ipynb` | [Transformación logarítmica (Titanic)](./03_Geometria_de_Datos/06-DataGeometry-1.ipynb) | `log1p`, asimetría, cardinalidad |
+| `06-DataGeometry-2.ipynb` | [Log y cardinalidad (Play Store)](./03_Geometria_de_Datos/06-DataGeometry-2.ipynb) | Reducción de dimensionalidad y multicolinealidad |
 
 ---
 
@@ -59,15 +59,16 @@ Antes de entrenar cualquier modelo hay que **conocer y arreglar los datos**. Aqu
 
 ## 🧰 Datos
 
-Los datasets viven en [`data/`](./data) 🍓 (incluye `playstore_limpio.csv`, generado en el notebook 06).
+Los datasets viven en [`data/`](./data) 🍓 (incluye `playstore_limpio.csv`, generado en `parserTensores.ipynb`).
 
 <div align="center">
 
 ```
  (\_/)
- (•ᴥ•)  ¡Siguiente parada: almacenes de datos!
+ (•ᴥ•)
  / >🍓
+   ¡Siguiente parada: almacenes de datos!
 ```
-[➡️ Unidades 3 y 4](../Unidad_3_y_4_Almacenes_y_Reglas)
+[➡️ Parcial #2](../Parcial%20%232)
 
 </div>

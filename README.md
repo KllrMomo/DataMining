@@ -21,7 +21,7 @@
 
 ## 🌸 ¡Hola! Bienvenid@ a mi portafolio
 
-Soy **Cynthia Mayrin Peredia Parra** 🐰 y este repositorio reúne todo lo que construí durante el semestre en **Aplicaciones de Minería de Datos** (Prof. Miguel Gonzalez Marquez): desde limpiar datos sucios hasta armar almacenes de datos, descubrir reglas de asociación y cazar bots en una competencia de Kaggle.
+Soy **Cynthia Mayrin Peredia Parra** 🐰 y este repositorio reúne todo lo que construí durante el semestre en **Aplicaciones de Minería de Datos** (Prof. Miguel Gonzalez Marquez): desde limpiar datos sucios hasta armar almacenes de datos, descubrir reglas de asociación, analizar redes, segmentar con clustering y cazar bots en una competencia de Kaggle.
 
 > 🍓 *"Un buen código no sirve de mucho si nadie puede entenderlo ni reproducirlo."*
 > Por eso cada carpeta tiene su propio README con tablas, aprendizajes y enlaces a los notebooks.
@@ -32,35 +32,60 @@ Soy **Cynthia Mayrin Peredia Parra** 🐰 y este repositorio reúne todo lo que 
 
 | 🎀 | Sección | Qué encontrarás |
 |:-:|---------|-----------------|
-| 1️⃣ | [📘 Unidad 1 · Fundamentos y preparación de datos](./Unidad_1_Fundamentos) | Exploración, limpieza, escalamiento y transformaciones (Parcial 1) |
-| 2️⃣ | [📗 Unidades 3 y 4 · Almacenes, OLAP y reglas](./Unidad_3_y_4_Almacenes_y_Reglas) | Modelo multidimensional, Data Warehouse, Apriori y restricciones (Parcial 2) |
-| 3️⃣ | [🏆 Operación Cazadores de Bots](./Operacion_Cazadores_de_Bots) | Competencia final en Kaggle, por etapas |
-| 4️⃣ | [🛠️ Stack tecnológico](#️-stack-tecnológico) | Herramientas que usé |
-| 5️⃣ | [▶️ Cómo reproducir](#️-cómo-reproducir-los-notebooks) | Para correr todo en tu computadora |
+| 1️⃣ | [📘 Parcial #1 · Fundamentos y preparación de datos](./Parcial%20%231) | Exploración, limpieza, escalamiento y transformaciones |
+| 2️⃣ | [📗 Parcial #2 · Almacenes, OLAP y reglas](./Parcial%20%232) | Modelo multidimensional, Data Warehouse, Apriori y restricciones |
+| 3️⃣ | [🕸️ Parcial #3 · Grafos y Clustering](./Parcial%20%233) | Redes con NetworkX, GMM, K-Means y DBSCAN |
+| 🏆 | [🏆 Operación Cazadores de Bots](./competencia-kaggle) | Competencia final en Kaggle, por etapas |
+| 🛠️ | [Stack tecnológico](#️-stack-tecnológico) | Herramientas que usé |
+| ▶️ | [Cómo reproducir](#️-cómo-reproducir-los-notebooks) | Para correr todo en tu computadora |
 
+---
 
+## 🏆 Operación Cazadores de Bots · Resumen de resultados
+
+| Etapa | 🍓 Enfoque / Modelo | 🎯 Macro F1 (Kaggle) |
+|:-----:|--------------------|:--------------------:|
+| Etapa 1 | ✏️ *[completa: ej. Random Forest + features de comportamiento]* | `0.XXX` |
+| Etapa 2 | ✏️ *[completa]* | `0.XXX` |
+| Etapa 3 | ✏️ *[completa]* | `0.XXX` |
+
+### 🐇 Hallazgos clave
+- 🍓 ✏️ *[Qué features separaron mejor a los bots de los humanos]*
+- 🍓 ✏️ *[Qué mejoró el desempeño entre etapas]*
+- 🍓 ✏️ *[Retos: desbalance de clases, sobreajuste, etc.]*
+
+➡️ Detalle completo en [`competencia-kaggle/`](./competencia-kaggle)
+
+---
 
 ## 🗺️ Estructura del repositorio
 
 ```
 DataMining/
 ├── 🍓 README.md
-├── 📘 Unidad_1_Fundamentos/
+├── 🏆 competencia-kaggle/ 
+│   ├── Etapa-1/
+│   └── etapa-2/
+├── 📘 Parcial #1/
 │   ├── 00_Entorno/
 │   ├── 01_Exploracion_Titanic/
 │   ├── 02_Limpieza_PlayStore/
 │   ├── 03_Geometria_de_Datos/
 │   └── data/
-├── 📗 Unidad_3_y_4_Almacenes_y_Reglas/
+├── 📗 Parcial #2/
 │   ├── 01_Modelo_Multidimensional/
 │   ├── 02_Data_Warehouse_y_OLAP/
 │   ├── 03_Reglas_de_Asociacion/
 │   ├── 04_Mineria_con_Restricciones/
-│   └── data/
-└── 🏆 Operacion_Cazadores_de_Bots/
-    ├── Etapa_1/
-    ├── Etapa_2/
-    └── Etapa_3/
+│   └── dataset/
+└── 🕸️ Parcial #3/
+    ├── Graphs/
+    ├── E-Commerce/
+    ├── Red Multiplex/
+    ├── Asincrona/
+    ├── Clusters/
+    ├── Logística en Baja California/
+    └── Presentacion/
 ```
 
 ---
@@ -73,7 +98,7 @@ DataMining/
 | **Pandas** | Limpieza, transformación, `groupby`, cubos OLAP en memoria |
 | **NumPy** | Álgebra lineal, distancias, vectorización |
 | **Matplotlib** | Gráficas, radar charts, visualización 3D |
-| **Scikit-Learn** | Modelos y métricas de la competencia |
+| **Scikit-Learn** | Modelos, clustering (K-Means, DBSCAN, GMM) y métricas |
 | **mlxtend** | Apriori y reglas de asociación |
 | **NetworkX** | Análisis de grafos y redes |
 | **Jupyter** | Notebooks interactivos |
@@ -94,7 +119,7 @@ source .venv/bin/activate        # En Windows: .venv\Scripts\activate
 # 3. Instala las dependencias
 pip install -r requirements.txt
 
-# 4. Abre Jupyter y ejecuta los notebooks en orden numérico 🐰
+# 4. Abre Jupyter y ejecuta los notebooks en el orden de las tablas de cada carpeta 🐰
 jupyter notebook
 ```
 
@@ -104,9 +129,11 @@ jupyter notebook
 
 ```
   (\_/)
-     (^ᴥ^)   
+  (^ᴥ^)
   / >🍓
   ¡Gracias por visitar mi portafolio!
 ```
 
 **Cynthia Mayrin Peredia Parra**
+
+</div>
