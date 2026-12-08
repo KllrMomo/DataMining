@@ -1,7 +1,7 @@
 <div align="center">
 
 # 📘🐰 Parcial #1 · Fundamentos y Preparación de Datos
-### *Parcial 1 · Explorar, limpiar y dar forma a los datos* 🍓
+### *Explorar, limpiar y dar forma a los datos* 🍓
 
 </div>
 
@@ -9,7 +9,7 @@
 
 ---
 
-## 🌸 ¿De qué trata esta unidad?
+## 🌸 ¿De qué trata este parcial?
 
 Antes de entrenar cualquier modelo hay que **conocer y arreglar los datos**. Aquí trabajé con dos datasets clásicos: el **Titanic** 🚢 y la **Google Play Store** 📱, aprendiendo a explorar, limpiar, escalar y transformar variables.
 
@@ -56,6 +56,30 @@ Antes de entrenar cualquier modelo hay que **conocer y arreglar los datos**. Aqu
 - 🐰 Las columnas de **alta cardinalidad** (`App`, `Name`, `Ticket`) se eliminan para evitar sobreajuste.
 
 ---
+
+## 🗂️ Estructura de esta carpeta
+
+```
+Parcial #1/
+├── 00_Entorno/
+│   ├── test_entorno.ipynb
+│   └── 02-DirtyWork.ipynb
+├── 01_Exploracion_Titanic/
+│   ├── primer_CV.ipynb
+│   ├── sumarizacion.ipynb
+│   └── interr_Datos.ipynb
+├── 02_Limpieza_PlayStore/
+│   ├── quirofanoDatos.ipynb
+│   ├── parserTensores.ipynb
+│   └── parseAvanzado.ipynb
+├── 03_Geometria_de_Datos/
+│   ├── 05-DataGeometry_1.ipynb
+│   ├── 05-DataGeometry_2.ipynb
+│   ├── 06-DataGeometry-1.ipynb
+│   └── 06-DataGeometry-2.ipynb
+└── data/
+    └── playstore_limpio.csv
+```
 
 ## 🧰 Datos
 

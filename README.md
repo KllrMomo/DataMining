@@ -21,7 +21,7 @@
 
 ## 🌸 ¡Hola! Bienvenid@ a mi portafolio
 
-Soy **Cynthia Mayrin Peredia Parra** 🐰 y este repositorio reúne todo lo que construí durante el semestre en **Aplicaciones de Minería de Datos** (Prof. Miguel Gonzalez Marquez): desde limpiar datos sucios hasta armar almacenes de datos, descubrir reglas de asociación, analizar redes, segmentar con clustering y cazar bots en una competencia de Kaggle.
+Soy **Cynthia Mayrin Peredia Parra** 🐰 y este repositorio reúne todo lo que construí durante el semestre en **Aplicaciones de Minería de Datos** (Prof. Miguel Gonzalez Marquez): desde limpiar datos sucios hasta armar almacenes de datos, descubrir reglas de asociación, analizar redes, segmentar con clustering y competir en Kaggle.
 
 > 🍓 *"Un buen código no sirve de mucho si nadie puede entenderlo ni reproducirlo."*
 > Por eso cada carpeta tiene su propio README con tablas, aprendizajes y enlaces a los notebooks.
@@ -35,38 +35,46 @@ Soy **Cynthia Mayrin Peredia Parra** 🐰 y este repositorio reúne todo lo que 
 | 1️⃣ | [📘 Parcial #1 · Fundamentos y preparación de datos](./Parcial%20%231) | Exploración, limpieza, escalamiento y transformaciones |
 | 2️⃣ | [📗 Parcial #2 · Almacenes, OLAP y reglas](./Parcial%20%232) | Modelo multidimensional, Data Warehouse, Apriori y restricciones |
 | 3️⃣ | [🕸️ Parcial #3 · Grafos y Clustering](./Parcial%20%233) | Redes con NetworkX, GMM, K-Means y DBSCAN |
-| 🏆 | [🏆 Operación Cazadores de Bots](./competencia-kaggle) | Competencia final en Kaggle, por etapas |
+| 🏆 | [🏆 Hackeando el Algoritmo de TikTok](./competencia-kaggle-uno) | Competencia en Kaggle |
+| 🏆 | [🏆 Operación Cazadores de Bots](./competencia-kaggle-dos) | Competencia final en Kaggle, por etapas |
 | 🛠️ | [Stack tecnológico](#️-stack-tecnológico) | Herramientas que usé |
 | ▶️ | [Cómo reproducir](#️-cómo-reproducir-los-notebooks) | Para correr todo en tu computadora |
+
+---
 
 ## 🗺️ Estructura del repositorio
 
 ```
 DataMining/
 ├── 🍓 README.md
-├── 🏆 competencia-kaggle/ 
-│   ├── Etapa-1/
-│   └── etapa-2/
-├── 📘 Parcial #1/
+├── 📋 requirements.txt
+├── 🏆 competencia-kaggle-uno/        ← Hackeando el Algoritmo de TikTok
+│   ├── notebooks/
+│   └── tiktok/
+├── 🏆 competencia-kaggle-dos/        ← Operación Cazadores de Bots
+│   ├── etapa-1/
+│   ├── etapa-2/
+│   └── etapa-3/
+├── 📘 Parcial #1/                    ← Fundamentos y preparación de datos
 │   ├── 00_Entorno/
 │   ├── 01_Exploracion_Titanic/
 │   ├── 02_Limpieza_PlayStore/
 │   ├── 03_Geometria_de_Datos/
 │   └── data/
-├── 📗 Parcial #2/
+├── 📗 Parcial #2/                    ← Almacenes, OLAP y reglas de asociación
 │   ├── 01_Modelo_Multidimensional/
-│   ├── 02_Data_Warehouse_y_OLAP/
+│   ├── 02_DataWarehouse_y_OLAP/
 │   ├── 03_Reglas_de_Asociacion/
 │   ├── 04_Mineria_con_Restricciones/
 │   └── dataset/
-└── 🕸️ Parcial #3/
-    ├── Graphs/
-    ├── E-Commerce/
-    ├── Red Multiplex/
+└── 🕸️ Parcial #3/                    ← Grafos y clustering
     ├── Asincrona/
     ├── Clusters/
+    ├── E-Commerce/
+    ├── Graphs/
     ├── Logística en Baja California/
-    └── Presentacion/
+    ├── Presentacion/
+    └── Red Multiplex/
 ```
 
 ---
