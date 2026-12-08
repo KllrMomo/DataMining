@@ -75,6 +75,6 @@ Cada notebook vive en la misma carpeta que sus datos 🍓, así que se leen con 
  / >🍓
  ¡Casi terminamos! Solo falta la competencia
 ```
-[➡️ Operación Cazadores de Bots](../competencia-kaggle)
+[➡️ Hackeando el Algoritmo de TikTok](../competencia-kaggle-uno) · [➡️ Operación Cazadores de Bots](../competencia-kaggle-dos)
 
 </div>

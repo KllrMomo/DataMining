@@ -29,9 +29,9 @@ Aquí los datos dejan de ser "tablas" y se vuelven **espacios vectoriales** 🌌
 ### ⭐ 02 · Data Warehouse y OLAP
 | 📓 Archivo | Notebook | 🍓 Tema | Dataset |
 |-----------|----------|---------|---------|
-| `02-DataWarehouses.ipynb` | [Esquema de estrella](./02_Data_Warehouse_y_OLAP/02-DataWarehouses.ipynb) | Hechos, dimensiones y pipeline ETL | Banca (sintético) |
-| `02-DataWarehouse_homework.ipynb` | [DW de la liga](./02_Data_Warehouse_y_OLAP/02-DataWarehouse_homework.ipynb) | Del archivo plano al modelo de estrella | Jugadores 2025-26 |
-| `03-OLAP_operations_exercise.ipynb` | [OLAP en Spotify](./02_Data_Warehouse_y_OLAP/03-OLAP_operations_exercise.ipynb) | Roll-up, Drill-down, Slice y Dice | Spotify 2024 |
+| `02-DataWarehouses.ipynb` | [Esquema de estrella](./02_DataWarehouse_y_OLAP/02-DataWarehouses.ipynb) | Hechos, dimensiones y pipeline ETL | Banca (sintético) |
+| `02-DataWarehouse_homework.ipynb` | [DW de la liga](./02_DataWarehouse_y_OLAP/02-DataWarehouse_homework.ipynb) | Del archivo plano al modelo de estrella | Jugadores 2025-26 |
+| `03-OLAP_operations_exercise.ipynb` | [OLAP en Spotify](./02_DataWarehouse_y_OLAP/03-OLAP_operations_exercise.ipynb) | Roll-up, Drill-down, Slice y Dice | Spotify 2024 |
 
 ### 🛒 03 · Reglas de asociación
 | 📓 Archivo | Notebook | 🍓 Tema | Dataset |
@@ -67,7 +67,7 @@ Parcial #2/
 │   ├── dimensionalidad.ipynb
 │   ├── 02-ScoutingGeo.ipynb
 │   └── docs/   (PDFs)
-├── 02_Data_Warehouse_y_OLAP/
+├── 02_DataWarehouse_y_OLAP/
 ├── 03_Reglas_de_Asociacion/
 ├── 04_Mineria_con_Restricciones/
 └── dataset/    (players_data-2025_2026.csv)
@@ -85,6 +85,6 @@ Parcial #2/
  / >🍓
  ¡Siguiente parada: grafos y clustering!
 ```
-[➡️ Parcial #3](../Parcial%20#3/)
+[➡️ Parcial #3](../Parcial%20%233)
 
 </div>
