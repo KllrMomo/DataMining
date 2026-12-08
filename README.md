@@ -39,25 +39,6 @@ Soy **Cynthia Mayrin Peredia Parra** 🐰 y este repositorio reúne todo lo que 
 | 🛠️ | [Stack tecnológico](#️-stack-tecnológico) | Herramientas que usé |
 | ▶️ | [Cómo reproducir](#️-cómo-reproducir-los-notebooks) | Para correr todo en tu computadora |
 
----
-
-## 🏆 Operación Cazadores de Bots · Resumen de resultados
-
-| Etapa | 🍓 Enfoque / Modelo | 🎯 Macro F1 (Kaggle) |
-|:-----:|--------------------|:--------------------:|
-| Etapa 1 | ✏️ *[completa: ej. Random Forest + features de comportamiento]* | `0.XXX` |
-| Etapa 2 | ✏️ *[completa]* | `0.XXX` |
-| Etapa 3 | ✏️ *[completa]* | `0.XXX` |
-
-### 🐇 Hallazgos clave
-- 🍓 ✏️ *[Qué features separaron mejor a los bots de los humanos]*
-- 🍓 ✏️ *[Qué mejoró el desempeño entre etapas]*
-- 🍓 ✏️ *[Retos: desbalance de clases, sobreajuste, etc.]*
-
-➡️ Detalle completo en [`competencia-kaggle/`](./competencia-kaggle)
-
----
-
 ## 🗺️ Estructura del repositorio
 
 ```
