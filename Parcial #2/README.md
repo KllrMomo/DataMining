@@ -85,6 +85,6 @@ Parcial #2/
  / >🍓
  ¡Siguiente parada: grafos y clustering!
 ```
-[➡️ Parcial #3](../Parcial%20#3)
+[➡️ Parcial #3](../Parcial%20#3/)
 
 </div>
